@@ -2,7 +2,7 @@ name: first-work-flow
 on: workflow_dispatch
 jobs:
   first-job:
-    runs-om: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Hello Github Action
         run: echo "Hello this is first worklow in github action"
